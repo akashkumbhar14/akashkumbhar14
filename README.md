@@ -1,4 +1,4 @@
-<!-- <h1 align="center">Hi, I'm Akash Kumbhar 👋</h1>
+<h1 align="center">Hi, I'm Akash Kumbhar</h1>
 <h3 align="center">Software Developer | AI & Web Enthusiast</h3>
 
 <p align="center">
@@ -21,16 +21,16 @@
 
 - Passionate about <b>Software Development</b>, <b>Problem Solving</b>, and <b>AI-based systems</b>
 - Interested in building <b>scalable web & mobile applications</b>
-- Strong foundation in <b>DSA, Backend, and Full-Stack development</b>
+- Strong foundation in <b>DSA and Full-Stack development</b>
 
 ---
 
 <h3>🛠️ Tech Stack</h3>
 
 <ul>
-  <li><b>Languages:</b> C++, Java, C#</li>
-  <li><b>Backend:</b> Node.js, .NET</li>
-  <li><b>Frontend:</b> React, React Native</li>
+  <li><b>Languages:</b> C++, Java, C# , PHP</li>
+  <li><b>Backend:</b> Node.js, .NET, Laravel</li>
+  <li><b>Frontend:</b> React.js, Ember.js, React Native</li>
   <li><b>Database:</b> MySQL, MongoDB</li>
   <li><b>Data & Automation:</b> Power BI, Power Apps, Power Automate</li>
   <li><b>Tools:</b> Git, Docker, Figma</li>
@@ -39,5 +39,5 @@
 ---
 
 <p align="center">
-  <i>“Learn consistently. Build meaningfully.”</i>
-</p> -->
+  <i>“Learn consistently.”</i>
+</p> 
