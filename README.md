@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Akash Kumbhar 👋</h1>
+<!-- <h1 align="center">Hi, I'm Akash Kumbhar 👋</h1>
 <h3 align="center">Software Developer | AI & Web Enthusiast</h3>
 
 <p align="center">
@@ -40,4 +40,4 @@
 
 <p align="center">
   <i>“Learn consistently. Build meaningfully.”</i>
-</p>
+</p> -->
