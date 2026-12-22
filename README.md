@@ -29,9 +29,12 @@ Databases	SQL Server, MySQL, MongoDB
 Analytics & automation	Power BI, Power Apps, Power Automate
 Tools	Git, Docker, Figma
 Coding activity
+GitHub contributions · Last 14 days
 <p align="center">
-  <a href="https://github.com/akashkumbhar14"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akashkumbhar14&amp;bg_color=101624&amp;color=A5B4FC&amp;line=818CF8&amp;point=67E8F9&amp;area=true&amp;area_color=4F46E5&amp;hide_border=true&amp;custom_title=GitHub%20contributions" alt="GitHub contribution graph for akashkumbhar14" /></a>
-</p><p align="center">
+  <a href="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=akashkumbhar14&amp;days=14&amp;height=360&amp;hide_title=true&amp;bg_color=101624&amp;color=F0F6FC&amp;line=A5B4FC&amp;point=67E8F9&amp;area=true&amp;area_color=6366F1&amp;hide_border=true&amp;radius=12"><img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=akashkumbhar14&amp;days=14&amp;height=360&amp;hide_title=true&amp;bg_color=101624&amp;color=F0F6FC&amp;line=A5B4FC&amp;point=67E8F9&amp;area=true&amp;area_color=6366F1&amp;hide_border=true&amp;radius=12" alt="Akash Kumbhar’s daily GitHub contributions over the last 14 days" /></a>
+</p>View my full contribution calendar on GitHub ↗
+LeetCode
+<p align="center">
   <a href="https://leetcode.com/akash_kumbhar14/"><img width="490" src="https://leetcard.jacoblin.cool/akash_kumbhar14?theme=dark&amp;ext=heatmap" alt="LeetCode problems solved and activity heatmap for akash_kumbhar14" /></a>
 </p><p align="center">
   <a href="https://github.com/akashkumbhar14?tab=repositories">Explore my code</a> ·
